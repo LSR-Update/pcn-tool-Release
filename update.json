@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "app": "pcn-tool",
+  "version": "1.2.0",
+  "release_date": "2026-12-03",
+  "channel": "stable",
+  "changelog": {
+    "added": [
+      "接入自升级体系：GitHub/Gitee 双源清单 + 内网 SMB 自动检查更新，升级包预下载完成后一键升级；下载失败可一键跳转飞书手册/下载页",
+      "应用配置迁移至 %LOCALAPPDATA%\\pcn-tool\\config.json（原注册表设置自动迁出）；设置页新增「软件更新」节（手动检查更新）",
+      "打包产物更名 PCN_Tool_v{版本}.zip；zip 内嵌 sources.json 支持现场换源"
+    ],
+    "changed": [],
+    "fixed": [],
+    "removed": []
+  },
+  "packages": [
+    {
+      "name": "PCN_Tool_v1.2.0.zip",
+      "kind": "portable",
+      "os": "win-x64",
+      "size": 21524902,
+      "sha256": "f96093cddb386c0a68ec26044dd35fe987e18726af7db0282b785171f9b14fed",
+      "urls": [
+        "https://github.com/LSR-Update/pcn-tool-Release/releases/download/v1.2.0/PCN_Tool_v1.2.0.zip"
+      ],
+      "manual": "https://zcnrg1e5hv0a.feishu.cn/wiki/TzB9w6u0Vi8FdOki6MQcvnJ7nge"
+    }
+  ],
+  "intranet": {
+    "base": "\\\\172.16.130.30\\驱动研发项目文件\\06_PC工具\\updates\\pcn-tool",
+    "packages": [
+      "PCN_Tool_v1.2.0.zip"
+    ]
+  }
+}
