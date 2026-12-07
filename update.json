@@ -1,37 +1,24 @@
 {
   "schema": 1,
   "app": "pcn-tool",
-  "version": "1.3.0",
-  "release_date": "2026-12-03",
+  "version": "1.3.1",
+  "release_date": "2026-12-07",
   "channel": "stable",
   "changelog": {
-    "added": [
-      "升级界面改版：升级信息上收原生菜单栏（设置三入口 + 升级菜单 + 右上角状态 chip），软件更新独立弹窗（状态回放与更新日志展示）",
-      "扫描批量并发化：批量发送探活指令统一收集应答、未应答节点自动重试一轮，大区段扫描从分钟级降至亚秒级（1~100 节点实测 126.7 秒 → 0.77 秒）"
-    ],
-    "changed": [
-      "升级包下载进度改为写入日志面板（每 10% 节流）"
-    ],
     "fixed": [
-      "修复有符号参数明细显示：负值不再显示为无符号位模式数字，按参数位宽补码渲染（如 -1234）",
-      "修复升级设置弹窗构造缺 parent 导致状态回放失效、点击「立即升级」无反应",
-      "修复弹窗状态被晚到的检查结果覆盖（现回放宿主终态）",
-      "修复升级成功自检不辨版本回退方向",
-      "修复 version.json 变更不触发版本宏刷新导致构建树版本号冻结"
-    ],
-    "removed": [
-      "退役页面内升级横幅（由菜单栏与状态 chip 承接）"
+      "修复固件升级后参数误报「写入失败」：回读验证失败（重启后参数未生效）现如实报告为 param_verify_failed，不再与真正写入失败（param_write_failed）混报",
+      "修复纯参数包执行误拦截：设备参数均已为目标值时弹窗明示「无可执行动作」，不再误导为未扫描比对；型号不符时给出型号核对指引"
     ]
   },
   "packages": [
     {
-      "name": "PCN_Tool_v1.3.0.zip",
+      "name": "PCN_Tool_v1.3.1.zip",
       "kind": "portable",
       "os": "win-x64",
-      "size": 21533170,
-      "sha256": "bb089434cef8ca425ed3b5dd26940942b114acc37b63311389205672b6694540",
+      "size": 21539219,
+      "sha256": "0435a61ccb6bb5c1f1ef6373602eafd429da229011b0203bc994b4c3168f42f8",
       "urls": [
-        "https://github.com/LSR-Update/pcn-tool-Release/releases/download/v1.3.0/PCN_Tool_v1.3.0.zip"
+        "https://github.com/LSR-Update/pcn-tool-Release/releases/download/v1.3.1/PCN_Tool_v1.3.1.zip"
       ],
       "manual": "https://zcnrg1e5hv0a.feishu.cn/wiki/TzB9w6u0Vi8FdOki6MQcvnJ7nge"
     }
@@ -39,7 +26,7 @@
   "intranet": {
     "base": "\\\\172.16.130.30\\驱动研发项目文件\\06_PC工具\\updates\\pcn-tool",
     "packages": [
-      "PCN_Tool_v1.3.0.zip"
+      "PCN_Tool_v1.3.1.zip"
     ]
   }
 }
